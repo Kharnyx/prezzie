@@ -90,6 +90,6 @@ wss.on('connection', (socket) => {
     });
 });
 
-server.listen(PORT, '127.0.0.1', () => {
-    console.log(`Listening on http://127.0.0.1:${PORT}`);
+server.listen(PORT, () => {
+    console.log(`Server is running on http://localhost:${PORT}`);
 });
