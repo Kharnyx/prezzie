@@ -1,12 +1,19 @@
-const socket = new WebSocket(`ws://${window.location.host}`);
-
 const readyBtn = document.getElementById('ready');
 const finishedBtn = document.getElementById('finished');
 const yourTurn = document.getElementById('your-turn');
 
 const number = document.getElementById('number');
 
+
+const apiSubDomain = "prezzie";
+const page = `${apiSubDomain}.onrender.com`;
+const apiBaseUrl = `https://${page}`;
+
+//let socket = "";
 const maxReconnetAttempts = 5;
+
+const wsUrl = `wss://${page}`;
+const socket = new WebSocket(wsUrl);
 
 window.connectWebSocket = function () {
     let reconnectAttempts = 0;
